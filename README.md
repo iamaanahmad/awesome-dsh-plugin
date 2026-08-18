@@ -2,7 +2,7 @@
 
 [![Awesome DSH Plugin](https://awesome-dsh-plugin.com/banner-en.png)](https://awesome-dsh-plugin.com)
 
-English | [中文](README.zh.md) | [日本語](README.ja.md)
+English | [中文](README.zh.md)
 
 > A curated list of plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`).
 
@@ -1569,10 +1569,7 @@ Full rules, examples, and the screenshots format: [contributing.md](contributing
 Listed here? Show it off:
 
 ![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)
-
-```markdown
 [![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
-```
 
 ## Disclaimer
 
